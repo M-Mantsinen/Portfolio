@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: #F7F7F5;
+}
+
+.index-header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 40px;
+    background-color: #CFCFD9;
+    box-sizing: border-box;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.header-logo {
+  width: 110px;
+  height: auto;
+}
+
+.menu-buttons {
+    display: flex;
+    gap: 50px;
+    font-size: larger;
+    margin-left: 0;
+}
+
+a.frontpage-button,
+a.projects-button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color: black;   
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.frontpage-about {
+    display: flex;
+    justify-content: flex-start;
+    padding: 60px 260px;
+    gap: 100px;
+}
+
+.about-selfie {
+    display: flex;
+    justify-content: center;
+}
+
+.about-text h1,
+.about-text p {
+    margin-top: 0; 
+    text-align: left; 
+    line-height: 1.7;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;            
+    padding: 50px 170px;
+    background-color: #CFCFD9;  
+    flex-wrap: wrap; 
+}
+
+.footer-card {
+    display: flex;
+    flex-direction: column;  
+    align-items: flex-start; 
+    gap: 10px;               
+}
+
+.footer-card h3,
+.footer-card p {
+  margin-top: 0;
+  text-align: left; 
+  line-height: 1.7;
+}
+
+
+
+
