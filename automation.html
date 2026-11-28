@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Portfolio</title>
+        <meta name="description" content="Portfolio done by Milla Mantsinen">
+        <link rel="stylesheet" href="project.css">
+    </head>
+    <body>
+        <header class="index-header">
+            <div class="menu">
+                <img src="images/Mlogo.png" alt="Mlogo" class="header-logo">
+                <div class="menu-buttons">
+                    <a href="index.html" class="frontpage-button">About</a>
+                    <a href="projects.html" class="projects-button">Projects</a>
+                </div>
+            </div>
+        </header>
+        <div class="project-intro project-intro-images">
+            <div class="project-text">
+                <h3>AI-powered automation</h3>
+                <p>AI-powered automation for processing orders at a fictional bakery.
+                </p>
+                <p>I developed an AI-powered automation workflow using the n8n platform to processes customer orders 
+                    and generate a suitable recipe. The workflow receives a customer's order, 
+                    uses AI to generate appropriate search terms based on the customer's preferences, 
+                    and uses those terms to search for recipes on the website using web scraping. 
+                    An AI-powered step then selects the most suitable recipe and modifies it according to the customer's order. 
+                    Finally, the finished recipe is saved to the appropriate data table based on whether 
+                    the customer has reported any allergies. This way, the recipe is saved either 
+                    to the allergy-friendly baking queue or the standard baking queue.
+                </p>
+                <p>I used several n8n nodes, such as Form Trigger, Basic LLM Chain, HTTP Request, HTML, Edit Fields, 
+                    IF, and Data Table. By combining these, I built the various steps of the automation process, 
+                    from receiving the customer's order to saving the finished recipe.
+                </p>
+                <p>The project helped me develop my skills in the design and implementation of automation systems, 
+                    as well as in the use of artificial intelligence as part of the automation process. 
+                    I gained hands-on experience in the versatile use of the n8n platform, connecting different nodes, 
+                    and integrating artificial intelligence into an automated workflow.
+                </p>
+                <p><strong>Technologies:</strong> n8n</p>
+                <p><strong>Date:</strong> 23.11.2026</p>
+            </div>
+            <div class="project-content">
+                <div class="project-linkcard">
+                    <h1>Project links:</h1>
+                    <a href="https://github.com/M-Mantsinen/n8n-bakery-automation">GitHub repository</a>
+                </div>
+                <div class="project-images">
+                    <img src="images/bakery_automation_workflow1.png" alt="workflow" class="automation-workflow">
+                    <img src="images/bakery_automation_workflow2.png" alt="workflow" class="automation-workflow">
+                </div>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="footer-card">
+                <h3>Contact me</h3>
+                <p>
+                    <strong>Phone:</strong> +358 40 939 5239
+                <br>
+                    <strong>Email:</strong> mantsinenmilla@gmail.com
+                <br>
+                    <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/milla-mantsinen-1238a6396/">Milla Mantsinen LinkedIn</a>
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>

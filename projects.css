@@ -68,6 +68,13 @@ a.projects-button {
     line-height: 2.5;
 }
 
+.project-button {
+    display: block;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
 .footer {
     display: flex;
     justify-content: space-between; 

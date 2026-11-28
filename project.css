@@ -102,4 +102,31 @@ a.projects-button {
   line-height: 1.7;
 }
 
+/* Project page with images */
+
+.project-intro-images .project-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.project-intro-images .project-content {
+    flex: 0 0 382px;
+    width: 382px;
+}
+
+.project-intro-images .project-linkcard {
+    box-sizing: border-box;
+    width: 100%;
+    flex: none;
+}
+
+.project-intro-images .automation-workflow {
+    display: block;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 30px;
+}
+
+
 
